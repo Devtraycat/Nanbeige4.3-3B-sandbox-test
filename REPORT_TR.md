@@ -2,7 +2,7 @@
 
 *Araştırma raporu · 11–13 Aralık 2026 · Proje: neutral-sandbox (`sandbox_v4.py`)*
 
-> English version: [REPORT_EN.md](REPORT_EN.md)
+> English version: [REPORT_EN.md](README.md)
 
 ## 1. Yönetici Özeti
 
